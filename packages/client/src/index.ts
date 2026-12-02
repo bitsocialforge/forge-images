@@ -124,7 +124,8 @@ async function postUpload(source: { file: Blob } | { url: string }, options: Upl
 
 /**
  * Uploads one file. Anonymous uploads need a fresh Turnstile token for each call.
- * @throws ForgeImagesError for API errors (403 Turnstile/ban, 413 too large, 415 type, 429 rate limit, ...).
+ * @throws ForgeImagesError for API errors (403 Turnstile/ban, 413 too large, 415 type, 422 corrupt image, 429 rate
+ *   limit, ...).
  */
 export async function uploadFile(file: Blob, options: UploadOptions = {}): Promise<UploadResult> {
   return postUpload({ file }, options);

@@ -151,7 +151,8 @@ short text suitable to show the uploader, not a stable contract.
 | 503 | `upload_authorization_unavailable` | Authorization or IP classification is unavailable; retry later |
 | 403 | `banned` | The IP or key is banned |
 | 413 | `too_large` | Over the limit for the type and access mode |
-| 415 | `unsupported_type` | Type not accepted, or the declared type contradicts the contents |
+| 415 | `unsupported_type` | Type not accepted, the declared type contradicts the contents, or an image is over 8192×8192 pixels in area |
+| 422 | `corrupt_media` | The image cannot be decoded: the file is truncated or damaged. Nothing was stored; re-save the file and upload again |
 | 422 | `url_fetch_failed` | The linked file could not be downloaded: DNS, connection, or TLS failure, a non-`2xx` answer, too many redirects, a timeout, or a broken transfer |
 | 429 | `rate_limited` | Includes a `Retry-After` header in seconds |
 | 451 | `blocked` | This exact file is blocked |
