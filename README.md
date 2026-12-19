@@ -1,16 +1,32 @@
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="site/src/assets/lockup.svg">
-    <img src="docs/assets/lockup-light.svg" alt="Forge Images" width="341" height="57">
-  </picture>
+<h1 align="center">
+  <a href="https://images.bitsocialforge.com/">
+    <picture>
+      <source media="(prefers-reduced-motion: no-preference)" srcset="docs/readme/forge-images.svg#ignite">
+      <img src="docs/readme/forge-images.svg" alt="Forge Images" width="100%">
+    </picture>
+  </a>
+</h1>
+
+<p align="center">Free, anonymous image and video hosting for <a href="https://5chan.app">5chan</a> and the web.</p>
+
+<p align="center">
+  <strong><a href="https://images.bitsocialforge.com/">Upload a file</a></strong> ·
+  <a href="https://images.bitsocialforge.com/faq">FAQ</a> ·
+  <a href="docs/API.md">API</a> ·
+  <a href="packages/client/README.md">JavaScript client</a> ·
+  <a href="https://images.bitsocialforge.com/report">Report a file</a>
 </p>
 
-# Forge Images
+**Paste a screenshot, drop a video or upload from a URL.** If you want to
+leave the filename out of the link, tick the box before you upload.
 
-Free, permanent media hosting by [Bitsocial Forge](https://bitsocialforge.com), and the upload provider behind
-[5chan](https://5chan.app). Anonymous uploads, no paid tiers, no expiry.
+[![Forge Images upload area with a sample photo.jpg link, Copy and Open buttons, and the filename option](docs/readme/upload.png)](https://images.bitsocialforge.com/)
 
-This repository is the public surface of the service:
+The example shows a **Live** link ready to copy. A pending link returns
+`404` until the file passes review. [Bitsocial Forge](https://bitsocialforge.com)
+runs the service with no paid tiers and no expiry.
+
+## In this repository
 
 | Path | What |
 |---|---|
